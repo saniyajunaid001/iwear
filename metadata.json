@@ -1,0 +1,12 @@
+{
+  "name": "iwear",
+  "description": "Premium Pakistani eyewear brand featuring AI-powered virtual try-on, nationwide delivery, and influencer-curated collections.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Virtual Try-On",
+    "E-commerce",
+    "AI Face Detection"
+  ]
+}
